@@ -1,5 +1,5 @@
 {
-  "version": "4.8",
+  "version": "4.9",
   "files": [
     {
       "path": "icon.png",
@@ -7,7 +7,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "2bf508c50c6a1684da84899508ecbe923c60caaf001c33deab69fb8679c642d8"
+      "sha256": "53a4172dc9812220b0a503816eed4cb0528f82c8f36fd5d02ded4419d14d8d5d"
     },
     {
       "path": "library/body/creative-0/blood-circulation.svg",
@@ -87,7 +87,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "0a700f737feeee9338cb7e03040d4350818a9a6ce8815193100a0546599eabff"
+      "sha256": "81ec51d948d192d58e78580a57bc9356eb2dff9a1b0bb0f5077ab9d01351b68b"
     },
     {
       "path": "v27-blood-parts.svg",
@@ -490,8 +490,56 @@
       "sha256": "bcfc320e09e8025ab220841350eeb28aa330cfbf2aca4d01f6f7bdf585f57914"
     },
     {
+      "path": "v49-immune-01.webp",
+      "sha256": "92e2ff634ccd0da8b876fb1d2192408bf864007c9fa60a00625585466047d983"
+    },
+    {
+      "path": "v49-immune-02.webp",
+      "sha256": "2e48ec6696e80419707a518a7ddf5d4d78425f984d1d7e5381c76305090eb473"
+    },
+    {
+      "path": "v49-immune-03.webp",
+      "sha256": "71d5ad1b01ca15878648e9e57d234210164c5e2b3a531fb9e36e8e18854ffe9c"
+    },
+    {
+      "path": "v49-immune-04.webp",
+      "sha256": "ea840895ede49e299778a39efa029b3e12fa382c8b4d12d5f912ab931793dd21"
+    },
+    {
+      "path": "v49-immune-05.webp",
+      "sha256": "b865ae40689fd2d9a0254dc396f61336b5e6caef3e5966e05c6e611a561b0aa2"
+    },
+    {
+      "path": "v49-immune-06.webp",
+      "sha256": "5390ec699d62715d953865a026727edfa2e73a1baf789dc02525e6c7330bb92e"
+    },
+    {
+      "path": "v49-immune-07.webp",
+      "sha256": "41c5519830b6cfea37d2dcd4f9629861b8e037c1692c999a34c0f527e7ed9a27"
+    },
+    {
+      "path": "v49-immune-08.webp",
+      "sha256": "7a0e1edd4a5f41c313793690dbd2ead86625331346a6fc6880a5d8eb4836a7c9"
+    },
+    {
+      "path": "v49-immune-09.webp",
+      "sha256": "e1f68a7d655de331c7b753741e9039dec0613ee3c983904e7fe038d32581c6b0"
+    },
+    {
+      "path": "v49-immune-10.webp",
+      "sha256": "01b51fa48be62015a36b089b69d6347dcd7b10090b0ba17fd9e12ed363f127a6"
+    },
+    {
+      "path": "v49-immune-11.webp",
+      "sha256": "628dbb5e47692749318834c6e2a540202a10d921991a5d2d3b0320b342f64adf"
+    },
+    {
+      "path": "v49-immune-12.webp",
+      "sha256": "6e6f9902ad3352cfc475648b08587734b23d68e418a90d11104cad549ef75cb1"
+    },
+    {
       "path": "version.json",
-      "sha256": "df43b08af0f2c773b836565d8fcecd3f68fc1518da45763a747d3b6dd76ed8ac"
+      "sha256": "169269b9b4423401b5cc56340aaafc84969a9ea1fe657730a88a31061eb9721d"
     }
   ]
 }
