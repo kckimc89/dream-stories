@@ -1,4 +1,4 @@
-const VERSION='6.2';
+const VERSION='6.3';
 const CACHE='dream-stories-v62';
 const ROOT=self.registration.scope;
 const INDEX=new URL('index.html',ROOT).href;
