@@ -1,5 +1,5 @@
 {
-  "version": "6.0",
+  "version": "6.1",
   "files": [
     {
       "path": "icon.png",
@@ -7,7 +7,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "fa693381f5dcbb9c1b45f2f35d70fe64f6c891044e466667deffee5aee35621a"
+      "sha256": "572ba9877c184f728068c942383a1bf6df9c6f10de91317222590540a2da5d11"
     },
     {
       "path": "library/body/creative-0/blood-circulation.svg",
@@ -87,7 +87,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "cd8dedf81bf57ecdee8af98e9e5b49bcb668f2cfc2eefbaeb6cb1335a61ee910"
+      "sha256": "8169de008f8b1b26636440a7c5406865c4a0d17b37296d0e4009c7a94ecb2c10"
     },
     {
       "path": "v27-blood-parts.svg",
@@ -735,7 +735,55 @@
     },
     {
       "path": "version.json",
-      "sha256": "131165eb30b72a744b75a2bd2a6978a23f4a1ad0f4ed7c57a0691d7d295987cf"
+      "sha256": "6d013364555e95805880a5c6f61787a5f06f31d4920ccfecdd43d112210886e8"
+    },
+    {
+      "path": "v61-picture-01.jpg",
+      "sha256": "1e87ba7fb059d819750176678ec6095fe0309b2e57bff10563efe6cb80996ac0"
+    },
+    {
+      "path": "v61-picture-02.jpg",
+      "sha256": "ea11326cc7af3db61677bd5e6d507de9b6fde3093b266b61ca1d21d453977b29"
+    },
+    {
+      "path": "v61-picture-03.jpg",
+      "sha256": "e1617b53bb6e15fd54923021affd4e3c2d6541252a49d74a1b295483364cbe1e"
+    },
+    {
+      "path": "v61-picture-04.jpg",
+      "sha256": "927b51b4bdff6bd31a4c26f4d9398c5e6122a3846cbd56302cf44ad8b9b2ab53"
+    },
+    {
+      "path": "v61-picture-05.jpg",
+      "sha256": "8b4e092e7b21e54ed010f62f2bd433b3bb22809786e093db32fb77622e3d257a"
+    },
+    {
+      "path": "v61-picture-06.jpg",
+      "sha256": "435374eb121accc8c640b4fa726dd888a09c0bf5ce170a7e26d6e196377989fc"
+    },
+    {
+      "path": "v61-picture-07.jpg",
+      "sha256": "17c5817bf66bad7062cac273c8b5e95e698592beb9bfcd0da1400701e7f4d68f"
+    },
+    {
+      "path": "v61-picture-08.jpg",
+      "sha256": "9c0ffcd88d1b7ff50c5669aee4b7950f5abb1a977b92c6d6883af2ea25e2cafd"
+    },
+    {
+      "path": "v61-picture-09.jpg",
+      "sha256": "61fc688d9569e957a78a89755fc997f5e6f46819b320142546ab197883e266d7"
+    },
+    {
+      "path": "v61-picture-10.jpg",
+      "sha256": "bc462e701b99f710175cfd996fa5239a5d66b2d042496461e57f65e66f75c577"
+    },
+    {
+      "path": "v61-picture-11.jpg",
+      "sha256": "3ad7c45834bbd039db515fe36646b39c28670110e3a87dbe62c6cdaef47c437e"
+    },
+    {
+      "path": "v61-picture-12.jpg",
+      "sha256": "553ff1c77cc2e0917b42cf6e4606d6a8b28526e0756f5c8fe3990231abcd92c5"
     }
   ]
 }
