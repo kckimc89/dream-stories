@@ -1,5 +1,5 @@
 {
-  "version": "5.2",
+  "version": "5.3",
   "files": [
     {
       "path": "icon.png",
@@ -7,7 +7,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "19e2820f65ac0c11a1c9d903dffb75025c91b75e524958021a86e364e1883ea1"
+      "sha256": "1b7e915d8717e994ec5eb6ab48384e53c468996e857533e1ff78f9ec2f7ebca2"
     },
     {
       "path": "library/body/creative-0/blood-circulation.svg",
@@ -87,7 +87,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "473c45287f18771587c82e7c81f8ffa2566064aa5e093f77ea13ed4e74aca32c"
+      "sha256": "4dd1acb47d00af978c472f5d7fc2070588f586a72656c58a326d6b5875460db8"
     },
     {
       "path": "v27-blood-parts.svg",
@@ -586,8 +586,56 @@
       "sha256": "1a3c6c194921e5a0a551a8758e985086815b2730b7f1e906ecca4e6640fa0550"
     },
     {
+      "path": "v53-heart-01.webp",
+      "sha256": "fd3b07d6391e363947c6afc7b022b3821d8999f81ed356412ae068fdfa521e24"
+    },
+    {
+      "path": "v53-heart-02.webp",
+      "sha256": "2b25e8cb3705e5d77fec80eee60901d0a9e17a31ae06d13f5fa3af357586e77f"
+    },
+    {
+      "path": "v53-heart-03.webp",
+      "sha256": "489f8918f9e24d338815637713c79f2bfbbe0fb3faae5749d292bb65e1362452"
+    },
+    {
+      "path": "v53-heart-04.webp",
+      "sha256": "4ffe6870d9580d25e9d4b24fa9b03787312550bbfe6b02f978487d4fb175f63c"
+    },
+    {
+      "path": "v53-heart-05.webp",
+      "sha256": "e72de206a3fba2dfd08ff8963053a5395319eb7a8e1cd4b3e3ec1190252ec51d"
+    },
+    {
+      "path": "v53-heart-06.webp",
+      "sha256": "62a8f97ee57af0977d7c46279e7d43a0ed0710c4048a07f2dff2dd6e1166e783"
+    },
+    {
+      "path": "v53-heart-07.webp",
+      "sha256": "a8165bf2a0597a25712c05bd0e3b078cb9667ae1133919cd79889d6da9ad9047"
+    },
+    {
+      "path": "v53-heart-08.webp",
+      "sha256": "1a8c1b54c6c363f778b12de62ebe5ee725026c23ec0a8f62554a7325333f671a"
+    },
+    {
+      "path": "v53-heart-09.webp",
+      "sha256": "05e29c4633307694526ffbba9b8951efcbfda966a8263baa8b4a2c9770435dfa"
+    },
+    {
+      "path": "v53-heart-10.webp",
+      "sha256": "4fd98d359ebaa94c7228be6c5811e4551029eb3d1d6e771ba03ef620c3ecf401"
+    },
+    {
+      "path": "v53-heart-11.webp",
+      "sha256": "308dd893a9dd132eb11796f240cd50dfffa5070fc885ba0e8b3ddb22b2340769"
+    },
+    {
+      "path": "v53-heart-12.webp",
+      "sha256": "92e8c1e6f2e2a9c53486e717451e8afec6ef9b493e63fdddddc673dd3db17037"
+    },
+    {
       "path": "version.json",
-      "sha256": "91d99bb0290713510438f4c3da3ace8be4eb93206fb201b688a64da5c68cb49e"
+      "sha256": "73089276b6f9c1578050271ba2fdb22ad589062fc5e2e1f9e04d5857fc28f95b"
     }
   ]
 }
