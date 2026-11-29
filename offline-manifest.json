@@ -1,5 +1,5 @@
 {
-  "version": "4.9",
+  "version": "5.0",
   "files": [
     {
       "path": "icon.png",
@@ -7,7 +7,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "53a4172dc9812220b0a503816eed4cb0528f82c8f36fd5d02ded4419d14d8d5d"
+      "sha256": "4916f30b17c1f33f488efb3ee04f287e96e333f335d3b3aa84539e0c992f5649"
     },
     {
       "path": "library/body/creative-0/blood-circulation.svg",
@@ -87,7 +87,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "81ec51d948d192d58e78580a57bc9356eb2dff9a1b0bb0f5077ab9d01351b68b"
+      "sha256": "63157ecd981a4bf165eb08a0eb2cd400e023051bcb1ad7e5aff840f9b32624a5"
     },
     {
       "path": "v27-blood-parts.svg",
@@ -538,8 +538,56 @@
       "sha256": "6e6f9902ad3352cfc475648b08587734b23d68e418a90d11104cad549ef75cb1"
     },
     {
+      "path": "v50-moon-01.webp",
+      "sha256": "46585c82bd3fbfd147ed40b243464c6a37feabb0de9ad172ed717742560fa74f"
+    },
+    {
+      "path": "v50-moon-02.webp",
+      "sha256": "44271450d8898cc28a9254b2f86d6a39d7e3625692adcfad75be5a912915bf63"
+    },
+    {
+      "path": "v50-moon-03.webp",
+      "sha256": "c9099576981db4ef1c9e9c9f46666efaa99b5fb04b883c31b9c8bd377f177813"
+    },
+    {
+      "path": "v50-moon-04.webp",
+      "sha256": "6b5d00b7427f15b81e2a925b6e8189346bf3c56a104cba92c46c9309b4139478"
+    },
+    {
+      "path": "v50-moon-05.webp",
+      "sha256": "22d715129403917607dde12099fb996bdce15e55b4963a9e10f5f08ec7789334"
+    },
+    {
+      "path": "v50-moon-06.webp",
+      "sha256": "210bc936e9e10bb43e4dccf6a9c69b5009733b7c8c25977a4c5406eee9cf4c6a"
+    },
+    {
+      "path": "v50-moon-07.webp",
+      "sha256": "26ec3534396e40be52562d2fca471adb51009bc59f5321c1cedab215feb1db92"
+    },
+    {
+      "path": "v50-moon-08.webp",
+      "sha256": "ad2bf347d70e62b7f6b7cdf449351c6c996da5116ce62bec2dcb4ac83e292bfc"
+    },
+    {
+      "path": "v50-moon-09.webp",
+      "sha256": "75961c8ddf2411ac8401339e32bec7b3c5b93c21232aa8adb92324849c8d3bf8"
+    },
+    {
+      "path": "v50-moon-10.webp",
+      "sha256": "75b052493f4f6d534c5fe1906854c673c2c50e46c55068f55c1a0d3d72f87158"
+    },
+    {
+      "path": "v50-moon-11.webp",
+      "sha256": "25a4bc2eaf4db3d20f8c8d47407e5f342c41833968ff53ec0b2ce586d1c0ba59"
+    },
+    {
+      "path": "v50-moon-12.webp",
+      "sha256": "1a3c6c194921e5a0a551a8758e985086815b2730b7f1e906ecca4e6640fa0550"
+    },
+    {
       "path": "version.json",
-      "sha256": "169269b9b4423401b5cc56340aaafc84969a9ea1fe657730a88a31061eb9721d"
+      "sha256": "06d2599692b8410384be6df85ebabc30e3112103605e8191fdbcfc6a38edfbd0"
     }
   ]
 }
