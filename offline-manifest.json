@@ -1,5 +1,5 @@
 {
-  "version": "6.6",
+  "version": "6.7",
   "files": [
     {
       "path": "icon.png",
@@ -7,7 +7,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "54499294dc2030242acee6d980c2b060e8b26e6fdc8761992b51856241ef39c7"
+      "sha256": "9c1ff4a97505a15ce9c8942713db3385c330afa68ff37dec4f95eefd7e902dff"
     },
     {
       "path": "library/body/creative-0/blood-circulation.svg",
@@ -87,7 +87,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "48172e41e51a77145b048095e10f6312e41c2b5104a287a5f7a5e5febeb0f3a2"
+      "sha256": "ddd2d5bbf0b5dabddf22e5f9f7f8337e1415858175595bd0fcff279886d83fe9"
     },
     {
       "path": "v27-blood-parts.svg",
@@ -734,10 +734,6 @@
       "sha256": "fee456b5c969d67c3666807260cee8925576eb1243f2e73690a2f0e18dd5c6d0"
     },
     {
-      "path": "version.json",
-      "sha256": "2fb15f8c158b174b09bc9d7b51c8dd43017ce9b8a0537d8af71d9d61d03d7190"
-    },
-    {
       "path": "v63-picture-01.jpg",
       "sha256": "699c10380e926f1e981b975a3477055502c861ccd05a7b94c1e5f39318cb0878"
     },
@@ -848,6 +844,42 @@
     {
       "path": "v66-habits-16.jpg",
       "sha256": "efedc14bc1ee0c3570c5345a0df7ef4684f2869ec5f8934e3d9febf230e4ee78"
+    },
+    {
+      "path": "v67-original-03.jpg",
+      "sha256": "5c01e85a40978a433b24cd58432d24f4675938688cb85ac3ff8d6fd98e4660d7"
+    },
+    {
+      "path": "v67-original-04.jpg",
+      "sha256": "39301493e4dd8eb88523a12d594e219904cd58ce9049a683b01d28400c55f09b"
+    },
+    {
+      "path": "v67-original-05.jpg",
+      "sha256": "11b2d538d519a57ff188909f51a75d88d00ec7f4c94211e237c1f44f977742e5"
+    },
+    {
+      "path": "v67-original-10.jpg",
+      "sha256": "aee957837d910ae413b399b6a9cb56ea6505a279e60ad9f8fb926e9560043c6d"
+    },
+    {
+      "path": "v67-original-12.jpg",
+      "sha256": "8fbeeb678a018fd44534901c85ba49c365bca23d6dfe9834748cc39c4d67e7a7"
+    },
+    {
+      "path": "v67-original-14.jpg",
+      "sha256": "57224880fa16da7ac8bb16db218e24a9a7deec817cb9f2f54a299778a0d643f2"
+    },
+    {
+      "path": "v67-original-15.jpg",
+      "sha256": "509ba76cafca5c5ccd7a6c90d3ff630734dfb422e148d3ed5a1a6b9f801a0af5"
+    },
+    {
+      "path": "v67-original-16.jpg",
+      "sha256": "f94c4063818ff3d3492278e817159f3017a9deec3dcf7a9f8c3c7c0780d18700"
+    },
+    {
+      "path": "version.json",
+      "sha256": "dd989082a70cd7ac974da757f1ff4cfee3eccec66bb0b644218931fe04b8170f"
     }
   ]
 }
