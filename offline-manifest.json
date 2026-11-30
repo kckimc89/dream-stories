@@ -1,5 +1,5 @@
 {
-  "version": "6.3",
+  "version": "6.4",
   "files": [
     {
       "path": "icon.png",
@@ -7,7 +7,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "d5dbeecbe41d96dff5eb80f54ed0845fe527ede0d9a35217930e91605c16ff95"
+      "sha256": "0ddfc5720792ec20f66c7f0076593ef6fdda48bd543201417a444d331ca131ae"
     },
     {
       "path": "library/body/creative-0/blood-circulation.svg",
@@ -87,7 +87,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "3b8274b95c8dc77783eca280f4cfd16fa6c82ec67c454731eb2b6f0dedab06e1"
+      "sha256": "e8498eef235d96285995a4d285549f122d57f213e53f4892d85ec9d69151c04d"
     },
     {
       "path": "v27-blood-parts.svg",
@@ -735,7 +735,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "eabbeb52100c94dd954dac41a2ed1d080610320e1f20a66b7670b2e0eaad3719"
+      "sha256": "273cd08af0cee275936aaae27011647f21a8e51e8b485ef546a16483a7305454"
     },
     {
       "path": "v63-picture-01.jpg",
@@ -784,6 +784,70 @@
     {
       "path": "v63-picture-12.jpg",
       "sha256": "f6a0b23e908282d34e7f239964b336ddbee5c4500d69fdbe66005c5b7506f10e"
+    },
+    {
+      "path": "v64-habits-01.jpg",
+      "sha256": "90e52115d41f6721c55929a2e5aa8163275eb2a7a85c4af9ce5228d0d705252f"
+    },
+    {
+      "path": "v64-habits-02.jpg",
+      "sha256": "630a7eb2fbab4e8aa26655ea7fc5d950bd607b7a44ca8b206f06b93cd9a7e447"
+    },
+    {
+      "path": "v64-habits-03.jpg",
+      "sha256": "d997343d8c6fb26e77daadf02907999e04d98ed38cc193ff99e90faf18e45f89"
+    },
+    {
+      "path": "v64-habits-04.jpg",
+      "sha256": "b153508736a5c2e0b90950816d12b64002d1b0357de72fd095a008d1e8efd6c4"
+    },
+    {
+      "path": "v64-habits-05.jpg",
+      "sha256": "5d5d1701150e0c7142e2e7a97c2f898bea2da22335d5f08acb40f34d4c461301"
+    },
+    {
+      "path": "v64-habits-06.jpg",
+      "sha256": "5702ce3ad3701e000e544a713f98d7ce7a91564cb70fa89377ec3f0fcf466a70"
+    },
+    {
+      "path": "v64-habits-07.jpg",
+      "sha256": "c7b7b2f44c46abdffdfe7a3be5fc0708affac73e6961f7cba1e12699dacd2337"
+    },
+    {
+      "path": "v64-habits-08.jpg",
+      "sha256": "3afe11c309d92a26fc4b6a8c49abc96109e58f207fe034e97d79927b7c5ecbae"
+    },
+    {
+      "path": "v64-habits-09.jpg",
+      "sha256": "92cc3913ace21f9820ef056eee9e3a4ddb3fe3c4ceef7fb54f1a36fa61a72038"
+    },
+    {
+      "path": "v64-habits-10.jpg",
+      "sha256": "a7f533864c2b7d4d4bc21f81e6686b782ef76a7e2d7415b4aa847f570512d3d6"
+    },
+    {
+      "path": "v64-habits-11.jpg",
+      "sha256": "5e8dcae804c9642dc64d536814688ca436ec99b80764bc576356c7cee0b7c3a9"
+    },
+    {
+      "path": "v64-habits-12.jpg",
+      "sha256": "a26e7136e7129d28637b0374dde6eb8ecf127283a20289674663fb0e499ee661"
+    },
+    {
+      "path": "v64-habits-13.jpg",
+      "sha256": "db8b533b39ce338e5a6f40425a8126d4e0c57635d0c53b2145be96d00851b62b"
+    },
+    {
+      "path": "v64-habits-14.jpg",
+      "sha256": "72f2516b967bcaea8583d5f527f5462bda4e656d94f9c6bba7860738ceebc5eb"
+    },
+    {
+      "path": "v64-habits-15.jpg",
+      "sha256": "68dff827506776d170d3ac9655991ffd9997fa67bae03cf01ee9d1b3b5c2ecc4"
+    },
+    {
+      "path": "v64-habits-16.jpg",
+      "sha256": "933160ae0168f61a26055f378f07675caf52e5c673e5b6760cc443f1ac5c87bc"
     }
   ]
 }
