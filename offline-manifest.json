@@ -1,5 +1,5 @@
 {
-  "version": "6.4",
+  "version": "6.6",
   "files": [
     {
       "path": "icon.png",
@@ -7,7 +7,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "0ddfc5720792ec20f66c7f0076593ef6fdda48bd543201417a444d331ca131ae"
+      "sha256": "54499294dc2030242acee6d980c2b060e8b26e6fdc8761992b51856241ef39c7"
     },
     {
       "path": "library/body/creative-0/blood-circulation.svg",
@@ -87,7 +87,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "e8498eef235d96285995a4d285549f122d57f213e53f4892d85ec9d69151c04d"
+      "sha256": "48172e41e51a77145b048095e10f6312e41c2b5104a287a5f7a5e5febeb0f3a2"
     },
     {
       "path": "v27-blood-parts.svg",
@@ -735,7 +735,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "273cd08af0cee275936aaae27011647f21a8e51e8b485ef546a16483a7305454"
+      "sha256": "2fb15f8c158b174b09bc9d7b51c8dd43017ce9b8a0537d8af71d9d61d03d7190"
     },
     {
       "path": "v63-picture-01.jpg",
@@ -786,68 +786,68 @@
       "sha256": "f6a0b23e908282d34e7f239964b336ddbee5c4500d69fdbe66005c5b7506f10e"
     },
     {
-      "path": "v64-habits-01.jpg",
-      "sha256": "90e52115d41f6721c55929a2e5aa8163275eb2a7a85c4af9ce5228d0d705252f"
+      "path": "v66-habits-01.jpg",
+      "sha256": "a3ab4a2564dabb151bfd848972167d6890a1e5a20789ced4f4e02f1266813386"
     },
     {
-      "path": "v64-habits-02.jpg",
-      "sha256": "630a7eb2fbab4e8aa26655ea7fc5d950bd607b7a44ca8b206f06b93cd9a7e447"
+      "path": "v66-habits-02.jpg",
+      "sha256": "1b7cf54ebaea8316452b77aa5f0d421876ba4e4f07050b07ca4f0643d5037d08"
     },
     {
-      "path": "v64-habits-03.jpg",
-      "sha256": "d997343d8c6fb26e77daadf02907999e04d98ed38cc193ff99e90faf18e45f89"
+      "path": "v66-habits-03.jpg",
+      "sha256": "45000a026ac78fc6436e57ba462fb6df3246f90740a4ae853199868cb7635046"
     },
     {
-      "path": "v64-habits-04.jpg",
-      "sha256": "b153508736a5c2e0b90950816d12b64002d1b0357de72fd095a008d1e8efd6c4"
+      "path": "v66-habits-04.jpg",
+      "sha256": "790a5a33d6483e28ab0177bf83b3418747e2a586f66d5b03fd743b5e7db4a18e"
     },
     {
-      "path": "v64-habits-05.jpg",
-      "sha256": "5d5d1701150e0c7142e2e7a97c2f898bea2da22335d5f08acb40f34d4c461301"
+      "path": "v66-habits-05.jpg",
+      "sha256": "c4dce441ac4b6eb23bf72cb6e6a6a7b7e7f095cea7f4cb70f30d8a0177da167c"
     },
     {
-      "path": "v64-habits-06.jpg",
-      "sha256": "5702ce3ad3701e000e544a713f98d7ce7a91564cb70fa89377ec3f0fcf466a70"
+      "path": "v66-habits-06.jpg",
+      "sha256": "e9c5e1a652e4b01c34de13c8c232879ae879ea4b0835889dc917d69edae0c0fd"
     },
     {
-      "path": "v64-habits-07.jpg",
-      "sha256": "c7b7b2f44c46abdffdfe7a3be5fc0708affac73e6961f7cba1e12699dacd2337"
+      "path": "v66-habits-07.jpg",
+      "sha256": "fd7438ddf0c5d1f5c4fc2652c9d13d2680fb01a611555c33f6b2acaa3b1e0450"
     },
     {
-      "path": "v64-habits-08.jpg",
-      "sha256": "3afe11c309d92a26fc4b6a8c49abc96109e58f207fe034e97d79927b7c5ecbae"
+      "path": "v66-habits-08.jpg",
+      "sha256": "70a23609c65c421935ac28d5461605391689dfbd486292fc4b371cb893419b98"
     },
     {
-      "path": "v64-habits-09.jpg",
-      "sha256": "92cc3913ace21f9820ef056eee9e3a4ddb3fe3c4ceef7fb54f1a36fa61a72038"
+      "path": "v66-habits-09.jpg",
+      "sha256": "42aaca0b12cb6fba7f876d3ed752f79a9444a63c34d0fa4aa5755c64e1003586"
     },
     {
-      "path": "v64-habits-10.jpg",
-      "sha256": "a7f533864c2b7d4d4bc21f81e6686b782ef76a7e2d7415b4aa847f570512d3d6"
+      "path": "v66-habits-10.jpg",
+      "sha256": "b034bf3b9c5a49936edef1c6e873539e437d018f14309252bd1b1b68ae7621f6"
     },
     {
-      "path": "v64-habits-11.jpg",
-      "sha256": "5e8dcae804c9642dc64d536814688ca436ec99b80764bc576356c7cee0b7c3a9"
+      "path": "v66-habits-11.jpg",
+      "sha256": "f7309cb2c29387ccb266135cf14f6c473e1a740536410cfb52be80fac6380820"
     },
     {
-      "path": "v64-habits-12.jpg",
-      "sha256": "a26e7136e7129d28637b0374dde6eb8ecf127283a20289674663fb0e499ee661"
+      "path": "v66-habits-12.jpg",
+      "sha256": "62e94cf9fb9f3f0ebea2f9505e2a755fe32b701ec914a5bbd69b88a18b8bd4f2"
     },
     {
-      "path": "v64-habits-13.jpg",
-      "sha256": "db8b533b39ce338e5a6f40425a8126d4e0c57635d0c53b2145be96d00851b62b"
+      "path": "v66-habits-13.jpg",
+      "sha256": "110f53024da53d0ab44c8b2231b752a6b48994fab80286f2a4067d9602aec844"
     },
     {
-      "path": "v64-habits-14.jpg",
-      "sha256": "72f2516b967bcaea8583d5f527f5462bda4e656d94f9c6bba7860738ceebc5eb"
+      "path": "v66-habits-14.jpg",
+      "sha256": "f33910f7b2e190d8ef935950767589da8c526164c6662e6ca682fe9f93d23bc0"
     },
     {
-      "path": "v64-habits-15.jpg",
-      "sha256": "68dff827506776d170d3ac9655991ffd9997fa67bae03cf01ee9d1b3b5c2ecc4"
+      "path": "v66-habits-15.jpg",
+      "sha256": "d0862dff68b26ef0aadfb6788afd17d61624b4e33d074453479510dd4d3f7dc9"
     },
     {
-      "path": "v64-habits-16.jpg",
-      "sha256": "933160ae0168f61a26055f378f07675caf52e5c673e5b6760cc443f1ac5c87bc"
+      "path": "v66-habits-16.jpg",
+      "sha256": "efedc14bc1ee0c3570c5345a0df7ef4684f2869ec5f8934e3d9febf230e4ee78"
     }
   ]
 }
