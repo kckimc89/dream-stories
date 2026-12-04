@@ -1,13 +1,69 @@
 {
-  "version": "6.7",
+  "version": "6.8",
   "files": [
+    {
+      "path": "hidden-props/apple.svg",
+      "sha256": "198dd7897caf04dc10c12430aa8a5421436ff6f188a3097b0fcbfcbdb019b941"
+    },
+    {
+      "path": "hidden-props/ball.svg",
+      "sha256": "13cfe0e46266cfedc8a3ffa823f4f0a7e4479856fec6d0c75da0eceb1e4557d9"
+    },
+    {
+      "path": "hidden-props/block.svg",
+      "sha256": "db6af6feccbfe41ef628ca782e41301be8bce35d0fd0692ec889ce7c7af2113a"
+    },
+    {
+      "path": "hidden-props/book.svg",
+      "sha256": "126308278eaacd6be5b435491b397cdaf8387fe5d267622b529582cad83c5029"
+    },
+    {
+      "path": "hidden-props/bow.svg",
+      "sha256": "5245ebbbaffd9cfdf9d6dac3b521b6afcafda060e406eeb9579bebf047498994"
+    },
+    {
+      "path": "hidden-props/butterfly.svg",
+      "sha256": "9c0861c6fe514bb64eb55d1c265d03a2aad73a32e291f1b50ee51b280fe27dfb"
+    },
+    {
+      "path": "hidden-props/cup.svg",
+      "sha256": "4a3dcff9bd31fc21e720fb712234c189f403cb9a55c5c02063453f4eca8f8785"
+    },
+    {
+      "path": "hidden-props/flower.svg",
+      "sha256": "3cdd64c2d60b4c6e232109f195a15933070204b71cda474afa5bff08b9fbba1c"
+    },
+    {
+      "path": "hidden-props/heart.svg",
+      "sha256": "f5ed6cf99cf4bb4cf9a421986151fb50e13d8b1933014f6cddb44bf470add70c"
+    },
+    {
+      "path": "hidden-props/leaf.svg",
+      "sha256": "d1731e490dcb04ba8a07847845154b45a0340fd9bff6aac0c924e85bd2636f86"
+    },
+    {
+      "path": "hidden-props/moon.svg",
+      "sha256": "4f74a793a06d133f6fd684b688610130c671d67075140f3debc2b3fd45762199"
+    },
+    {
+      "path": "hidden-props/pencil.svg",
+      "sha256": "41547260c6b4c35eaf90219c3dabb6371c0d484fda0cbaee77ae134455434f1b"
+    },
+    {
+      "path": "hidden-props/spoon.svg",
+      "sha256": "160163e403f9a68c596950e237530046688dfb9c7f214bf68f49026306dffaa9"
+    },
+    {
+      "path": "hidden-props/star.svg",
+      "sha256": "2154c297a2d7596cca2cf61d1943a85c96920ad772ad3144ca564f0a4917506f"
+    },
     {
       "path": "icon.png",
       "sha256": "a23041f9d3b6d06e95321cdd23db0ca63afc742c54f033f4722fc7650929fad2"
     },
     {
       "path": "index.html",
-      "sha256": "9c1ff4a97505a15ce9c8942713db3385c330afa68ff37dec4f95eefd7e902dff"
+      "sha256": "ed141454ac594a53419a31a65c3676e2638f3a2012e84d6a0f9da2564311f195"
     },
     {
       "path": "library/body/creative-0/blood-circulation.svg",
@@ -87,7 +143,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "ddd2d5bbf0b5dabddf22e5f9f7f8337e1415858175595bd0fcff279886d83fe9"
+      "sha256": "f798d1c9526d91d99e72d2b52b0a202f0907f786a7f29e1557b3946ea088f81b"
     },
     {
       "path": "v27-blood-parts.svg",
@@ -879,7 +935,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "dd989082a70cd7ac974da757f1ff4cfee3eccec66bb0b644218931fe04b8170f"
+      "sha256": "a7c3395e9d67570107a7b72c3dbe6a314b550c3355182df5770c7af59269c399"
     }
   ]
 }

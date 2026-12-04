@@ -1,5 +1,5 @@
-const VERSION='6.7';
-const CACHE='dream-stories-v67';
+const VERSION='6.8';
+const CACHE='dream-stories-v68';
 const ROOT=self.registration.scope;
 const INDEX=new URL('index.html',ROOT).href;
 const MANIFEST=new URL('offline-manifest.json',ROOT).href;
