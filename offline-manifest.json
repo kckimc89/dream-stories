@@ -1,5 +1,5 @@
 {
-  "version": "7.3",
+  "version": "7.4",
   "files": [
     {
       "path": "icon.png",
@@ -7,7 +7,7 @@
     },
     {
       "path": "index.html",
-      "sha256": "6667dc77b486fc739a196a8d547110b88e3d0f98640cfb30e1a1aeeab2457ba0"
+      "sha256": "91022630bb14d2c830ccdd8d8ab32f9aaf6e22da804b0e0d4b0864ed85342c7a"
     },
     {
       "path": "library/body/creative-0/blood-circulation.svg",
@@ -87,7 +87,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "4699d3a0988334d093f3b56a09ebfd8eb1075fd5aa91bf26325640dd4047af8b"
+      "sha256": "049e945c74ae21c466af8b120cd9da8a283b62b2299c881ecd78ecbd6e2e40e3"
     },
     {
       "path": "v27-blood-parts.svg",
@@ -879,7 +879,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "afa0a5651d458914a875d88fda845d7636680fd225f7eb115b3ebeb3eee21d32"
+      "sha256": "e7c51895e02f153955dc2ba3bf0871784797a1b55eb36562b74d99fbf1e7b398"
     }
   ]
 }
