@@ -1,117 +1,13 @@
 {
-  "version": "7.0",
+  "version": "7.1",
   "files": [
-    {
-      "path": "hidden-props/acorn.svg",
-      "sha256": "b85c72ea13952bebf73c7f9ab0227d64cecb61f34cbc3a1b95e0dc4416471bae"
-    },
-    {
-      "path": "hidden-props/apple.svg",
-      "sha256": "8a3033c775cffafa5735778293b1e526d32e29cb56210f472ef4dec868c176b8"
-    },
-    {
-      "path": "hidden-props/ball.svg",
-      "sha256": "227de1517fd107bef81d49e80a753d5165aac1c8ba350ce6c5d5bd5db74db5b2"
-    },
-    {
-      "path": "hidden-props/block.svg",
-      "sha256": "febd45d6efd750684b1ada4760b7a3f91729e7f55ba8cabb4a0a202f57f35c7d"
-    },
-    {
-      "path": "hidden-props/book.svg",
-      "sha256": "85c31800d658f29c4e392c9042536969ebf6f4c90c062438c3e2f670636be509"
-    },
-    {
-      "path": "hidden-props/bow.svg",
-      "sha256": "8cf90c1a37f12da27db5dc7918c0e2dee8b6f09e4876f6864fedbc09ae364e36"
-    },
-    {
-      "path": "hidden-props/brush.svg",
-      "sha256": "1858ddccfe57ceb8a1bfd075d8323da48800fdf4d109f890c2dbdc9d1684cd6d"
-    },
-    {
-      "path": "hidden-props/butterfly.svg",
-      "sha256": "729d4c6777383dd346f29cbf2cb8586a932760feee5d9f666b3e08671be7efa1"
-    },
-    {
-      "path": "hidden-props/butterflyblue.svg",
-      "sha256": "7356c623afc0530a39bbd31f78ce8afc785138cfe5fca4bd983039f91b58b488"
-    },
-    {
-      "path": "hidden-props/car.svg",
-      "sha256": "3f83ff489a4061ceec330117d2785ca4960478c7855bede40081656454c87fd1"
-    },
-    {
-      "path": "hidden-props/cup.svg",
-      "sha256": "7ea1ef33e9c26097e754407b7880348f8799b2526add0dcf2c2702b0949a425c"
-    },
-    {
-      "path": "hidden-props/flower.svg",
-      "sha256": "36523616f075fd386ca65560cf2eedfaf35e3189f26fdeaed45ecb8a04984e58"
-    },
-    {
-      "path": "hidden-props/heart.svg",
-      "sha256": "b58ccd01cee738be61463fd30884ec455dd3cf3b15cb5633d192cb7168684d0c"
-    },
-    {
-      "path": "hidden-props/leaf.svg",
-      "sha256": "8237a51b3000def2c53616a648fcc55a984d90a128a1f51a3022f9acc6f6621c"
-    },
-    {
-      "path": "hidden-props/leafgold.svg",
-      "sha256": "e9bf1e3582a682fd976258adcb51541e7a4f313a5b229305de223f09aa2cf8de"
-    },
-    {
-      "path": "hidden-props/moon.svg",
-      "sha256": "8cee2d20c8baecc8ce768c5d0a6bdf3d1211d03358c262b24e50cdca291daafd"
-    },
-    {
-      "path": "hidden-props/pear.svg",
-      "sha256": "07ab9acfc405e078f89b5afd8d3b5f8217e2146b0e34bf658eea0188ceee7382"
-    },
-    {
-      "path": "hidden-props/pencil.svg",
-      "sha256": "1b01da8d443b1b18bdaaf3b25ed7d1c886601e47f1e9e5f95451fcf866f05ab6"
-    },
-    {
-      "path": "hidden-props/rabbit.svg",
-      "sha256": "9145b5cd9be8f9283db3eb08795b4fb131992081c67c3a83f98d48f244044858"
-    },
-    {
-      "path": "hidden-props/ribbonblue.svg",
-      "sha256": "2b39dbd95163ac86b6ee76586b21c8bc54617e30a778e06984ca9ca6438d3ed4"
-    },
-    {
-      "path": "hidden-props/rose.svg",
-      "sha256": "fd0c78d455157860cb22111890c3a43580e4ebeeba8b366278141160d636bd6b"
-    },
-    {
-      "path": "hidden-props/shell.svg",
-      "sha256": "31811762230339381c785e1952bad48a5730115fc24d8df467ba0e54a51d0325"
-    },
-    {
-      "path": "hidden-props/spoon.svg",
-      "sha256": "9e1327a144ebb9c092d80a10822553139e6321978825dc52988d8513f5d0cc49"
-    },
-    {
-      "path": "hidden-props/star.svg",
-      "sha256": "7204823780662f2b89beb1a4acc1c6c49d34404fc65e2c7c6ea1d51990034d12"
-    },
-    {
-      "path": "hidden-props/teddy.svg",
-      "sha256": "11e288561b32fb898880226c4a41711643301a708b4aa8ebcbfaca14320c9048"
-    },
-    {
-      "path": "hidden-props/tulip.svg",
-      "sha256": "854153bef67080d93257320bbd3237f4b857429b8db0b6cc76d3ffefcccda021"
-    },
     {
       "path": "icon.png",
       "sha256": "a23041f9d3b6d06e95321cdd23db0ca63afc742c54f033f4722fc7650929fad2"
     },
     {
       "path": "index.html",
-      "sha256": "49c3ea5c865cbf2251fcca32c7606953d3a3a3ea0e186559073c819f72e98235"
+      "sha256": "cd45ddcd620e6d7d7ba1d8bc1c7e494c57809be48e347f5f041f2e45c9570792"
     },
     {
       "path": "library/body/creative-0/blood-circulation.svg",
@@ -191,7 +87,7 @@
     },
     {
       "path": "sw.js",
-      "sha256": "613bebfda963f0532f5d5f2a57a5017dfb2e731a95f4cd0baf1914bafce0da0a"
+      "sha256": "63a7d9749b05afd9e3c027ce1d35ad5a8a6352ec8ce66f51ce28b0adc0b83a9e"
     },
     {
       "path": "v27-blood-parts.svg",
@@ -983,7 +879,7 @@
     },
     {
       "path": "version.json",
-      "sha256": "5efac3045c24d2bed24e87509bf66ef379ab84f4e9ebc292cab379779e0b5717"
+      "sha256": "c633af99aace7c8241934127ae69367eab740f6b58c70b015f31bf114ab7da32"
     }
   ]
 }
