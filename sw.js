@@ -1,4 +1,4 @@
-const VERSION='7.11', CACHE='dream-stories-v711', ROOT=self.registration.scope;
+const VERSION='7.12', CACHE='dream-stories-v712', ROOT=self.registration.scope;
 const url=p=>new URL(p,ROOT).href, INDEX=url('index.html'), MANIFEST=url('offline-manifest.json');
 let job=null, state={busy:false,count:0,total:0,errors:[]};
 async function digest(r){const h=await crypto.subtle.digest('SHA-256',await r.clone().arrayBuffer());return Array.from(new Uint8Array(h),x=>x.toString(16).padStart(2,'0')).join('')}
